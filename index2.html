@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SERAPHE Jewellery</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Georgia', serif;
+}
+
+body{
+background:#faf6f2;
+color:#333;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:32px;
+letter-spacing:3px;
+color:#c89f73;
+font-weight:bold;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#555;
+font-size:17px;
+}
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(255,255,255,.4),
+rgba(255,255,255,.4)),
+url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1200');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(255,255,255,0.75);
+padding:40px;
+border-radius:20px;
+}
+
+.hero h1{
+font-size:70px;
+color:#b98a5c;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.btn{
+background:#c89f73;
+color:white;
+padding:14px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+text-decoration:none;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#b98a5c;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.price{
+font-size:20px;
+font-weight:bold;
+color:#c89f73;
+margin-top:10px;
+}
+
+.about{
+background:#fff;
+text-align:center;
+padding:80px 12%;
+line-height:1.8;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+max-width:600px;
+padding:15px;
+margin:10px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+.contact button{
+background:#c89f73;
+color:white;
+padding:15px 40px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+footer{
+background:#f1e8df;
+padding:30px;
+text-align:center;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+SERAPHE
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Collection</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>SERAPHE Jewellery</h1>
+
+<p>Dainty as Stardust, Made to be Cherished</p>
+
+<a href="#collection" class="btn">
+Explore Collection
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="collection">
+
+<h2 class="section-title">
+Featured Collection
+</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1200">
+<div class="card-content">
+<h3>Celestial Pearl Necklace</h3>
+<p>Elegant pearl design inspired by starlight.</p>
+<div class="price">₹1,299</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1200">
+<div class="card-content">
+<h3>Golden Star Ring</h3>
+<p>Minimal luxury for everyday wear.</p>
+<div class="price">₹899</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?q=80&w=1200">
+<div class="card-content">
+<h3>Charm Bracelet</h3>
+<p>Soft feminine design with premium finish.</p>
+<div class="price">₹1,499</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2 class="section-title">
+About SERAPHE
+</h2>
+
+<p>
+
+SERAPHE Jewellery is a premium fashion jewellery brand inspired by
+stars, elegance and timeless beauty. Our collections are crafted
+to help women express their individuality through delicate and
+luxurious designs. Every piece is thoughtfully created to bring
+confidence, sophistication and charm to everyday moments.
+
+</p>
+
+</section>
+
+<section class="section contact" id="contact">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<br>
+
+<input type="email" placeholder="Your Email">
+
+<br>
+
+<textarea rows="6"
+placeholder="Your Message"></textarea>
+
+<br>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>SERAPHE Jewellery</h3>
+
+<p>Dainty as Stardust, Made to be Cherished.</p>
+
+<br>
+
+<p>© 2026 SERAPHE Jewellery. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
